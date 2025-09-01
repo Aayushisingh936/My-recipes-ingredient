@@ -1,0 +1,76 @@
+header {
+    text-align: center;
+    color:blue;
+}
+h1 {
+    text-align: center;
+    background-color:yellow;
+    color:blue;
+}
+body{
+    background-color: rgb(231, 191, 197);
+}
+h2{
+    text-align: center;
+   background-color:yellow;
+   color:blue;
+}
+h3{
+    color:rgb(99, 24, 170);
+}
+
+div {
+    width: 1000;
+    height: 2000;
+    background-color: antiquewhite;
+    border: 2px solid black;
+    display: inline-block; 
+
+}
+img:hover{
+    transform: scale(1.02);
+    box-shadow: 0 8px 25px; 
+}
+li:hover{
+    transform: scale(1.02);
+    box-shadow: 0 8px 25px;
+}
+#box1{margin-right: 100px;
+
+}
+#box2{margin-right: 100px;
+
+}
+h3:hover{
+    transform: scale(1.02);
+    box-shadow: 0 8px 25px;
+}
+
+h1:hover{
+    transform: scale(1.02) ;
+    box-shadow: 0 8px 25px;
+}
+h2:hover{
+    transform: scale(1.02);
+    box-shadow: 0 8px 25px;
+}
+p:hover{
+    transform: scale(1.02);
+    box-shadow: 0 8px 25px;
+    color:blue;
+}
+div:hover{
+    transform: scale(1.02);
+    box-shadow: 0 8px 25px;
+}
+#box1{
+    padding: 8px;
+}
+#box2{
+    padding: 8px;
+}
+#box3 {
+    padding: 8px;
+}
+
+
